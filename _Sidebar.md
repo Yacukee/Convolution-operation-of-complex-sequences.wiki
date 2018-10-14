@@ -1,3 +1,5 @@
+_# **CONVNEW.M**_
+
 * %convnew.m
 * function [y,ny]= convnew(x,nx,h,nh)%建立convnew子函数
 * %x为一信号幅度样值向量，nx为x对应的时间向量
